@@ -75,36 +75,20 @@ body {
   color: #24476b;
 }
 
-.student-form {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 12px;
-}
-
-.student-form input,
-.student-form select,
-.filter-section select {
-  min-width: 0;
-  padding: 11px;
-  border: 1px solid #d2dce8;
-  border-radius: 6px;
-  font-size: 14px;
-  background-color: white;
-}
-
-.student-form input {
-  flex: 1 1 180px;
-}
-
-.student-form select {
-  flex: 1 1 150px;
-}
-
 .filter-section {
   display: flex;
   align-items: center;
   flex-wrap: wrap;
   gap: 12px;
+}
+
+.filter-section select {
+  min-width: 150px;
+  padding: 11px;
+  border: 1px solid #d2dce8;
+  border-radius: 6px;
+  font-size: 14px;
+  background-color: white;
 }
 
 .students-container {
@@ -130,8 +114,8 @@ body {
   display: flex;
   align-items: center;
   justify-content: center;
-  width: 70px !important;
-  height: 70px !important;
+  width: 70px;
+  height: 70px;
   min-width: 70px;
   margin: 0 auto 12px;
   border-radius: 50%;
@@ -149,7 +133,6 @@ body {
   background: linear-gradient(135deg, #a99af5, #8e82e8);
 }
 
-/* Couleurs différentes selon la première lettre */
 .student-card:nth-child(3n + 1) .student-avatar {
   background: linear-gradient(135deg, #a99af5, #8e82e8);
 }
@@ -234,11 +217,5 @@ body {
   .students-container {
     grid-template-columns: 1fr;
     gap: 18px;
-  }
-
-  .student-form input,
-  .student-form select {
-    flex-basis: 100%;
-    width: 100%;
   }
 }
